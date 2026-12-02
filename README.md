@@ -1,32 +1,34 @@
 # Hi, I'm Denis Dallas
 
-Full-stack developer and security enthusiast focused on practical products and defensive security work.
+I'm a full-stack developer and cybersecurity analyst building practical software products and defensive security projects.
 
-I build AI-assisted tools, multi-agent workspaces, client websites, and structured cybersecurity portfolios.
+My work spans web applications, AI-assisted product workflows, automation, and structured SOC/DFIR investigations. I focus on clear product boundaries, honest feature claims, maintainable code, and documented security practices.
 
-### Featured projects
+## Featured projects
 
-| Project | Description | Live |
-|---------|-------------|------|
-| [App-Pulse-](https://github.com/denisdallas/App-Pulse-) | AI-powered market research & product intelligence platform | [app-pulse-six.vercel.app](https://app-pulse-six.vercel.app) |
-| [SOC-DFIR-Investigations-](https://github.com/denisdallas/SOC-DFIR-Investigations-) | Professional SOC & DFIR portfolio with simulated incident investigations | — |
-| [Nexus-Cyber](https://github.com/denisdallas/Nexus-Cyber) | Multi-agent AI workspace for developers and security analysts | [nexus-cyber-ebon.vercel.app](https://nexus-cyber-ebon.vercel.app) |
-| [gigradar](https://github.com/denisdallas/gigradar) | Automated discovery of paid technical opportunities and prospects | [gigradar-ten.vercel.app](https://gigradar-ten.vercel.app) |
-| [Cyber-Shadow-V](https://github.com/denisdallas/Cyber-Shadow-V) | Retro cyberpunk stealth action web game (installable PWA) | [cyber-shadow-v.vercel.app](https://cyber-shadow-v.vercel.app) |
+| Project | What it demonstrates | |
+|---|---|---|
+| [AppPulse Intelligence](https://github.com/denisdallas/App-Pulse-) | Product intelligence, marketplace research, review analysis, React/TypeScript, Express, PostgreSQL, and optional Gemini analysis | [Live app](https://app-pulse-six.vercel.app) |
+| [PLAYTIME](https://github.com/denisdallas/PLAYTIME) | Multi-agent AI workspace, streaming model providers, persona-based workflows, and backend integration boundaries | [Live app](https://nexus-cyber-ebon.vercel.app) |
+| [SOC & DFIR Investigations](https://github.com/denisdallas/SOC-DFIR-Investigations-) | Fictional incident investigations, evidence handling, timelines, detection examples, and defensive response reporting | [Repository](https://github.com/denisdallas/SOC-DFIR-Investigations-) |
+| [Cyber Shadow](https://github.com/denisdallas/Cyber-Shadow-V) | Retro cyberpunk stealth game, browser gameplay, and installable PWA | [Play](https://cyber-shadow-v.vercel.app) |
+| [GigRadar](https://github.com/denisdallas/gigradar) | Automated discovery and evidence-based assessment of technical opportunities and business prospects | [Live app](https://gigradar-ten.vercel.app) |
 
-### What I work with
+## Technical focus
 
-**Languages & frameworks:** TypeScript · React / Next.js · Vite · Bun · Python  
-**Data & backend:** PostgreSQL · Drizzle · Supabase · Express  
-**AI:** Google Gemini · multi-agent patterns  
-**Infra & delivery:** Vercel · GitHub Actions · Tailwind CSS
+- **Frontend:** TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS
+- **Backend & data:** Node.js, Express, Python, PostgreSQL, Supabase, Drizzle
+- **AI & automation:** Gemini, Groq, OpenAI-compatible model APIs, agent workflows
+- **Security:** SOC workflows, digital forensics and incident response, evidence handling, detection engineering fundamentals
+- **Delivery:** Git, GitHub Actions, Bun, pnpm, Vercel
 
-### Currently
+## Current focus
 
-- Shipping and refining production apps
-- Maintaining clean documentation and licensing across repositories
-- Deepening defensive security (SOC / DFIR) portfolio work
+- Building and improving real-world web applications
+- Developing practical AI-assisted software workflows
+- Strengthening defensive security and incident investigation skills
+- Keeping projects documented, tested, and transparent about their capabilities
 
----
+I'm open to junior software development and cybersecurity opportunities, as well as constructive collaboration.
 
-Feel free to explore the repositories. Feedback and collaboration are welcome.
+Feel free to explore the repositories or connect through GitHub.
