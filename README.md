@@ -9,7 +9,7 @@ My work spans web applications, AI-enabled product features, automation, and str
 | Project | What it demonstrates | Link |
 |---|---|---|
 | [AppPulse Intelligence](https://github.com/denisdallas/App-Pulse-) | Product intelligence, marketplace research, review analysis, React/TypeScript, Express, PostgreSQL, and optional Gemini analysis | [Live app](https://app-pulse-six.vercel.app) |
-| [PLAYTIME](https://github.com/denisdallas/PLAYTIME) | Multi-agent AI workspace, streaming model providers, persona-based workflows, and backend integration boundaries | [Live app](https://nexus-cyber-ebon.vercel.app) |
+| [PLAYTIME](https://github.com/denisdallas/PLAYTIME) | Single-user AI workspace prototype, streaming model providers, and clearly documented integration limits | [Repository](https://github.com/denisdallas/PLAYTIME) |
 | [SOC & DFIR Investigations](https://github.com/denisdallas/SOC-DFIR-Investigations-) | Fictional incident investigations, evidence handling, timelines, detection examples, and defensive response reporting | [Repository](https://github.com/denisdallas/SOC-DFIR-Investigations-) |
 | [Cyber Shadow](https://github.com/denisdallas/Cyber-Shadow-V) | Retro cyberpunk stealth game, browser gameplay, and installable PWA | [Play](https://cyber-shadow-v.vercel.app) |
 | [GigRadar](https://github.com/denisdallas/gigradar) | Automated discovery and evidence-based assessment of technical opportunities and business prospects | [Live app](https://gigradar-ten.vercel.app) |
