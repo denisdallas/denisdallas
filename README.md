@@ -6,7 +6,7 @@ My work spans web applications, AI-assisted product workflows, automation, and s
 
 ## Featured projects
 
-| Project | What it demonstrates | |
+| Project | What it demonstrates | Live app |
 |---|---|---|
 | [AppPulse Intelligence](https://github.com/denisdallas/App-Pulse-) | Product intelligence, marketplace research, review analysis, React/TypeScript, Express, PostgreSQL, and optional Gemini analysis | [Live app](https://app-pulse-six.vercel.app) |
 | [PLAYTIME](https://github.com/denisdallas/PLAYTIME) | Multi-agent AI workspace, streaming model providers, persona-based workflows, and backend integration boundaries | [Live app](https://nexus-cyber-ebon.vercel.app) |
