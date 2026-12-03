@@ -2,11 +2,11 @@
 
 I'm a full-stack developer and cybersecurity analyst building practical software products and defensive security projects.
 
-My work spans web applications, AI-assisted product workflows, automation, and structured SOC/DFIR investigations. I focus on clear product boundaries, honest feature claims, maintainable code, and documented security practices.
+My work spans web applications, AI-enabled product features, automation, and structured SOC/DFIR investigations. I focus on clear product boundaries, honest feature claims, maintainable code, and documented security practices.
 
 ## Featured projects
 
-| Project | What it demonstrates | Live app |
+| Project | What it demonstrates | Link |
 |---|---|---|
 | [AppPulse Intelligence](https://github.com/denisdallas/App-Pulse-) | Product intelligence, marketplace research, review analysis, React/TypeScript, Express, PostgreSQL, and optional Gemini analysis | [Live app](https://app-pulse-six.vercel.app) |
 | [PLAYTIME](https://github.com/denisdallas/PLAYTIME) | Multi-agent AI workspace, streaming model providers, persona-based workflows, and backend integration boundaries | [Live app](https://nexus-cyber-ebon.vercel.app) |
@@ -25,7 +25,7 @@ My work spans web applications, AI-assisted product workflows, automation, and s
 ## Current focus
 
 - Building and improving real-world web applications
-- Developing practical AI-assisted software workflows
+- Building practical AI-enabled product features
 - Strengthening defensive security and incident investigation skills
 - Keeping projects documented, tested, and transparent about their capabilities
 
