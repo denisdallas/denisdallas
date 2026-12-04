@@ -1,34 +1,30 @@
 # Hi, I'm Denis Dallas
 
-I'm a full-stack developer and cybersecurity analyst building practical software products and defensive security projects.
+I'm a full-stack developer and cybersecurity analyst focused on building practical software and explaining each project's scope clearly.
 
-My work spans web applications, AI-enabled product features, automation, and structured SOC/DFIR investigations. I focus on clear product boundaries, honest feature claims, maintainable code, and documented security practices.
+I work mainly with TypeScript, JavaScript, React, and Node.js. This portfolio includes web applications, AI-enabled features, and security projects ranging from prototypes to production-style systems. Each repository README describes its setup, checks, current status, and operational limits.
 
 ## Featured projects
 
 | Project | What it demonstrates | Link |
 |---|---|---|
-| [AppPulse Intelligence](https://github.com/denisdallas/App-Pulse-) | Product intelligence, marketplace research, review analysis, React/TypeScript, Express, PostgreSQL, and optional Gemini analysis | [Live app](https://app-pulse-six.vercel.app) |
-| [PLAYTIME](https://github.com/denisdallas/PLAYTIME) | Single-user AI workspace prototype, streaming model providers, and clearly documented integration limits | [Repository](https://github.com/denisdallas/PLAYTIME) |
-| [SOC & DFIR Investigations](https://github.com/denisdallas/SOC-DFIR-Investigations-) | Fictional incident investigations, evidence handling, timelines, detection examples, and defensive response reporting | [Repository](https://github.com/denisdallas/SOC-DFIR-Investigations-) |
-| [Cyber Shadow](https://github.com/denisdallas/Cyber-Shadow-V) | Retro cyberpunk stealth game, browser gameplay, and installable PWA | [Play](https://cyber-shadow-v.vercel.app) |
-| [GigRadar](https://github.com/denisdallas/gigradar) | Automated discovery and evidence-based assessment of technical opportunities and business prospects | [Live app](https://gigradar-ten.vercel.app) |
+| [Flip Notes](https://github.com/denisdallas/FlipNotes) | Marketplace app research, review analysis, role-checked workspace and admin flows, React, TypeScript, Express, and PostgreSQL. The public demo uses illustrative sample records, and some store connectors do not yet have verified live results. | [Existing live app](https://app-pulse-six.vercel.app) |
+| [ATLAS](https://github.com/denisdallas/ATLASResearch) | Browser drone simulation, a 3D spatial view, and optional Gemini image analysis. Flight data is simulated; it does not control a physical aircraft. | [Repository](https://github.com/denisdallas/ATLASResearch) |
+| [PLAYTIME](https://github.com/denisdallas/PLAYTIME) | Local, single-user AI workspace prototype with streamed model responses and documented integration and storage limits. | [Repository](https://github.com/denisdallas/PLAYTIME) |
+| [Cyber Shadow](https://github.com/denisdallas/CyberShadow) | Browser-based stealth game and installable Progressive Web App. | [Play](https://cyber-shadow-v.vercel.app) |
+| [GigRadar](https://github.com/denisdallas/gigradar) | Automated research for paid technical opportunities and potential business prospects, with evidence links and separate categories. | [Live app](https://gigradar-ten.vercel.app) |
+| [ClipDrop](https://github.com/denisdallas/ClipDrop) | Next.js interface for a configured third-party media provider, with no fabricated download results. | [Repository](https://github.com/denisdallas/ClipDrop) |
 
 ## Technical focus
 
-- **Frontend:** TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS
-- **Backend & data:** Node.js, Express, Python, PostgreSQL, Supabase, Drizzle
-- **AI & automation:** Gemini, Groq, OpenAI-compatible model APIs, agent workflows
-- **Security:** SOC workflows, digital forensics and incident response, evidence handling, detection engineering fundamentals
-- **Delivery:** Git, GitHub Actions, Bun, pnpm, Vercel
+- **Languages used across these projects:** TypeScript and JavaScript
+- **Frontend:** React, Next.js, Vite, Tailwind CSS
+- **Server and data:** Node.js, Express, PostgreSQL, SQLite, Supabase
+- **AI integrations:** Gemini, Groq, OpenRouter
+- **Delivery:** GitHub Actions, Bun, pnpm, Vercel
 
-## Current focus
+## Collaboration
 
-- Building and improving real-world web applications
-- Building practical AI-enabled product features
-- Strengthening defensive security and incident investigation skills
-- Keeping projects documented, tested, and transparent about their capabilities
+I'm open to constructive code review and collaboration. Please see each repository's README for setup instructions and its current readiness or deployment limits.
 
-I'm open to junior software development and cybersecurity opportunities, as well as constructive collaboration.
-
-Feel free to explore the repositories or connect through GitHub.
+All six repositories declare MIT for source code. Original reports and sample data use CC BY 4.0 where stated in the repository; check each repo's license files for scope.
